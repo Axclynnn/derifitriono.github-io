@@ -1,0 +1,32 @@
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.jumbotron {
+  padding-top: 6rem;
+  background-color: #a1ffff;
+}
+
+#projects {
+  background-color: #a1ffff;
+}
+
+#about {
+  background-color: #fff; /* Pastikan sama dengan warna SVG */ /*
+  Hilangkan celah garis */
+}
+
+#contant {
+  background-color: #fff;
+}
+
+/* ...existing code... */
+footer {
+  background-color: #0d6efd; /* Samakan dengan warna SVG * /* Hilangkan celah garis */
+  padding: 20px 0;
+}
+/* ...existing code... */
+
+section {
+  padding-top: 5rem;
+}
